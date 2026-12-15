@@ -1,0 +1,7 @@
+{
+  "name": "web-docentes",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
